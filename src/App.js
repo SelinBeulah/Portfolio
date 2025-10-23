@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Github, Linkedin, Mail, ExternalLink, Code, Database, Server, Layout, Download } from 'lucide-react';
+// import emailjs from '@emailjs/browser';
 import { GiStairsGoal } from "react-icons/gi";
 import resumePDF from './assets/SelinBeulah_7mnths_Intern.pdf';
 
@@ -7,6 +8,7 @@ export default function Portfolio() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isVisible, setIsVisible] = useState({});
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
+  // const [isSending, setIsSending] = useState(false)
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -30,7 +32,7 @@ export default function Portfolio() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert('Message sent! (This is a demo)');
+    // alert('Message sent! (This is a demo)');
     setFormData({ name: '', email: '', message: '' });
   };
 
@@ -39,19 +41,19 @@ export default function Portfolio() {
       title: "Customer Relationship Management",
       description: "Designed and developed a CRM web application using the MERN stack that enables efficient customer data management, integrated billing generation, Implemented secure login, dynamic dashboards, and invoice PDF export features.",
       tech: ["MongoDB", "Express.js", "React.js", "Node.js"],
-      link: "#"
+      
     },
     {
       title: "Food Management System",
       description: "A Food Ordering Web Application developed using the MERN stack that allows users to browse, order, and manage food items online. The application features user authentication, menu browsing, cart management,and admin panel for managing food items and orders.",
       tech: ["MongoDB", "Express.js", "React.js", "Node.js"],
-      link: "#"
+      
     },
     {
       title: "CNG Products Website",
       description: "Developed and designed a responsive website interface for a company dealing with CNG products and services.I created reusable components, ensured cross-browser compatibility, and optimized the layouts for performance and responsiveness across devices, delivering a professional front-end design aligned with industry standards.",
       tech: ["React.js", "HTML5", "CSS3", "Bootstrap"],
-      link: "#"
+    
     }
   ];
 
@@ -59,7 +61,7 @@ export default function Portfolio() {
     frontend: ["React.js", "HTML5", "CSS3", "JavaScript (ES6+)", "Bootstrap"],
     backend: ["Node.js", "Express.js", "RESTful APIs"],
     database: ["MongoDB", "Schema Design"],
-    tools: ["Git", "GitHub", "Version Control"]
+    tools: ["Git", "GitHub", "VS Code"]
   };
 
   const experience = {
@@ -81,9 +83,13 @@ export default function Portfolio() {
       <nav className="fixed top-0 w-full bg-black/95 backdrop-blur-sm z-50 border-b border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <div className="text-2xl font-bold">
-              <span className="text-white"><a href="#home" color='white'><GiStairsGoal className='stair' /></a></span>
-            </div>
+          <div className="text-2xl font-bold">
+  <a href="#home" className="flex items-center gap-1 text-white transition-colors">
+  <GiStairsGoal className="text-2xl" id='stair' /> &nbsp;
+    <span>Portfolio</span>
+    
+  </a>
+</div>
 
             <div className="hidden md:flex space-x-8">
               {['Home', 'About', 'Experience', 'Projects', 'Skills', 'Contact'].map((item) => (
@@ -133,6 +139,7 @@ export default function Portfolio() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
+            <br />
               <p className="text-lg text-gray-300">Hello, It's Me</p>
               <h1 className="text-5xl md:text-6xl font-bold">
                 Selin Beulah
@@ -141,7 +148,7 @@ export default function Portfolio() {
                 And I'm a <span className="text-purple-400 font-semibold">MERN Stack Developer</span>
               </p>
               <p className="text-gray-300 leading-relaxed max-w-xl">
-              Enthusiastic and detail-oriented MERN Stack Developer with strong knowledge of MongoDB, Express.js, React.js, and Node.js. Skilled in building responsive, user-friendly, and scalable web applications using modern JavaScript (ES6+) and RESTful APIs. Passionate about translating ideas into clean, efficient code and delivering seamless user experiences. A quick learner and dedicated team player eager to contribute to innovative software solutions and continuously enhance technical expertise in a dynamic environment.
+              Enthusiastic and detail-oriented MERN Stack Developer with strong knowledge of MongoDB, Express.js, React.js, and Node.js. Passionate about translating ideas into clean, efficient code and delivering seamless user experiences. A quick learner and dedicated team player eager to contribute to innovative software solutions and continuously enhance technical expertise in a dynamic environment.
               </p>
               
               <div className="flex gap-4 pt-4">
@@ -192,10 +199,10 @@ export default function Portfolio() {
             About <span className="text-purple-400">Me</span>
           </h2>
           
-          <div className="max-w-4xl mx-auto mt-12 space-y-8">
-            <p className="text-gray-300 text-lg leading-relaxed text-center">
-              I'm Selin Beulah, a dedicated MERN Stack Developer with a strong enthusiasm for creating dynamic and responsive web applications. I have a solid understanding of MongoDB, Express.js, React.js, and Node.js, along with experience using modern front-end tools like Bootstrap. I'm passionate about writing clean, maintainable code and love turning ideas into smooth, user-centered digital experiences.
-            </p>
+        <div className="max-w-5xl mx-auto mt-12 space-y-8">
+  <p className="text-gray-300 text-lg leading-relaxed text-center max-w-4xl mx-auto px-4">
+    I'm Selin Beulah, a dedicated MERN Stack Developer with a strong enthusiasm for creating dynamic and responsive web applications. I have a solid understanding of MongoDB, Express.js, React.js, and Node.js, along with experience using modern front-end tools like Bootstrap. Skilled in building responsive, user-friendly, and scalable web applications using modern JavaScript (ES6+) and RESTful APIs. I'm passionate about writing clean, maintainable code and love turning ideas into smooth.
+  </p>
 
           
             <div className="flex justify-center py-8">
@@ -210,9 +217,9 @@ export default function Portfolio() {
               </div>
             </div>
 
-            <p className="text-gray-300 text-lg leading-relaxed text-center">
-              With 7 months of internship experience in MERN Stack, I've worked on projects that involved building interactive interfaces, managing APIs, and handling data flow between the client and server. This experience not only strengthened my technical skills but also enhanced my ability to adapt, collaborate, and think creatively to solve challenges. I'm now eager to take on new opportunities where I can continue learning, contribute to meaningful projects, and grow as a professional developer.
-            </p>
+           <p className="text-gray-300 text-lg leading-relaxed text-center max-w-4xl mx-auto px-4">
+    With 7 months of internship experience in MERN Stack, I've worked on projects that involved building interactive interfaces, managing APIs, and handling data flow between the client and server. This experience not only strengthened my technical skills but also enhanced my ability to adapt, collaborate, and think creatively to solve challenges. I'm now eager to take on new opportunities where I can continue learning, contribute to meaningful projects, and grow as a professional developer.
+  </p>
             
             <div className="grid grid-cols-2 gap-6 pt-6 max-w-md mx-auto">
               <div className="text-center">
@@ -312,12 +319,12 @@ export default function Portfolio() {
                     </span>
                   ))}
                 </div>
-                <a
+                {/* <a
                   href={project.link}
                   className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300 transition-colors text-sm"
                 >
                   View Project <ExternalLink size={14} />
-                </a>
+                </a> */}
               </div>
             ))}
           </div>
