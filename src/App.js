@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Github, Linkedin, Mail, ExternalLink, Code, Database, Server, Layout, Download } from 'lucide-react';
-// import emailjs from '@emailjs/browser';
 import { GiStairsGoal } from "react-icons/gi";
 import resumePDF from './assets/SelinBeulah_7mnths_Intern.pdf';
 
@@ -8,7 +7,7 @@ export default function Portfolio() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isVisible, setIsVisible] = useState({});
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
-  // const [isSending, setIsSending] = useState(false)
+
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -73,8 +72,7 @@ export default function Portfolio() {
       "Built scalable MERN stack applications with optimized code for high performance and reliability",
       "Designed responsive user interfaces using React, Bootstrap, and CSS for seamless cross-device experience",
       "Integrated RESTful APIs and real-time data streaming for dynamic dashboards and product showcases",
-      "Collaborated with a team using Git version control to manage code and ensure smooth project workflow.",
-      "Implemented form validation, authentication, and CRUD operations, enhancing application usability and security."
+      "Collaborated with a team using Git version control to manage code and ensure smooth project workflow."
     ]
   };
 
@@ -268,18 +266,9 @@ export default function Portfolio() {
           </div>
 
           <div className="max-w-4xl mx-auto mt-12">
-            <h3 className="text-2xl font-bold mb-6 text-center">Education & <span className="text-purple-400">Certifications</span></h3>
+            <h3 className="text-2xl font-bold mb-6 text-center">Certifications</h3>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
-                <h4 className="text-xl font-bold mb-2">Master of Business Administration</h4>
-                <p className="text-purple-400">PET Engineering College</p>
-                <p className="text-gray-400 text-sm mt-1">Anna University | 2022 - 2024</p>
-              </div>
-              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
-                <h4 className="text-xl font-bold mb-2">Bachelor of Commerce</h4>
-                <p className="text-purple-400">SCOTT Christian College</p>
-                <p className="text-gray-400 text-sm mt-1">Manonmaniam Sundaranar University | 2019 - 2022</p>
-              </div>
+              
               <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
                 <h4 className="text-xl font-bold mb-2">MERN Stack Development Certification</h4>
                 <p className="text-purple-400">Kitkat Software Technologies</p>
@@ -319,12 +308,7 @@ export default function Portfolio() {
                     </span>
                   ))}
                 </div>
-                {/* <a
-                  href={project.link}
-                  className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300 transition-colors text-sm"
-                >
-                  View Project <ExternalLink size={14} />
-                </a> */}
+               
               </div>
             ))}
           </div>
@@ -410,6 +394,21 @@ export default function Portfolio() {
           </div>
         </div>
       </section>
+
+      <div className="max-w-4xl mx-auto mt-0">
+            <h3 className="text-2xl font-bold mb-6 text-center">Education</h3>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
+                <p className="text-gray-200 text-1xl mt-1">I have completed my Master of Business Administration (MBA) from PET Engineering College, affiliated with Anna University (2022–2024).</p>
+              </div>
+              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
+                <p className="text-gray-200 text-1xl mt-1">I have also completed my Bachelor of Commerce (B.Com) from SCOTT Christian College, affiliated with Manonmaniam Sundaranar University (2019–2022).</p>
+              </div>
+              
+            </div>
+          </div>
+
+          <br />
 
       <section id="contact" className="py-20 border-t border-gray-800 bg-black">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
